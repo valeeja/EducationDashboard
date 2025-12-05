@@ -15,6 +15,7 @@ Includes features for adding, editing, deleting, sorting, filtering, and searchi
 ## Tech Stack
 - Frontend: HTML, CSS, Vanilla JavaScript
 - Backend: Node.js, Express.js
-- Database: In-memory (can be replaced with SQL/NoSQL)
+- Database: In-memory 
+
 
 
